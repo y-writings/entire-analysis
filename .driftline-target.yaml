@@ -1,0 +1,13 @@
+version: 2
+source:
+    repository: y-writings/templates
+    ref: main
+files:
+    - id: github-workflows
+    - id: commitlint
+    - id: lefthook
+    - id: pinact
+    - id: mise
+    - id: mise-project
+    - id: LICENSE
+    - id: entire
